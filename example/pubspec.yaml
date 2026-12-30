@@ -1,0 +1,21 @@
+name: td_experiment_example
+description: Interactive example for the ThinkingData experiment plugin.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  td_experiment:
+    path: ../
+  thinking_analytics: ^3.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

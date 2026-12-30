@@ -1,0 +1,26 @@
+name: td_experiment
+description: ThinkingData experiment SDK for Flutter. Fetch experiment parameters, read typed values and track feature exposure on Android and iOS.
+version: 1.0.0
+homepage: https://www.thinkingdata.cn
+
+environment:
+  sdk: '>=2.12.0 <4.0.0'
+  flutter: '>=1.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  td_remote_config: 1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: cn.thinkingdata.td_experiment
+        pluginClass: TDExperimentPlugin
+      ios:
+        pluginClass: TDExperimentPlugin
